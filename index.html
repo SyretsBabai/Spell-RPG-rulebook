@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spell RPG — Rulebook</title>
+<style>
+  :root {
+    --paper: #eceff1;
+    --heading: #263238;
+    --text: #333;
+    --text-secondary: #555;
+    --line: #cfd8dc;
+    --accent: #37474f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 4rem 1.5rem;
+    background: var(--paper);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+  }
+  main {
+    max-width: 42rem;
+    width: 100%;
+  }
+  h1 {
+    color: var(--heading);
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+    letter-spacing: 0.02em;
+  }
+  .subtitle {
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+  }
+  .lang-list {
+    list-style: none;
+    margin: 0 0 2.5rem;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .lang-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #fff;
+  }
+  .lang-row.disabled {
+    opacity: 0.55;
+  }
+  .lang-name {
+    font-weight: 600;
+    color: var(--heading);
+    min-width: 8rem;
+  }
+  .lang-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .lang-links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .lang-links a:hover {
+    border-bottom-color: var(--accent);
+  }
+  .soon {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding-top: 1.25rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Spell RPG</h1>
+  <p class="subtitle">Rulebook and diagrams, by language.</p>
+
+  <ul class="lang-list">
+    <li class="lang-row">
+      <span class="lang-name">English</span>
+      <span class="lang-links">
+        <a href="en/rulebook.html">Diagrammed rulebook</a>
+        <a href="en/rules.md">Plain rules</a>
+      </span>
+    </li>
+    <li class="lang-row disabled">
+      <span class="lang-name">Русский</span>
+      <span class="soon">coming soon</span>
+    </li>
+    <li class="lang-row disabled">
+      <span class="lang-name">Українська</span>
+      <span class="soon">coming soon</span>
+    </li>
+  </ul>
+
+  <footer>
+    <p><em>Spell</em> is © 2015 Taylor Smith and Whimsy Machine Media. This is an unofficial fan project — a reworked, diagrammed rulebook based on the original game — and is not affiliated with or endorsed by the original creators.</p>
+  </footer>
+</main>
+</body>
+</html>
